@@ -14,7 +14,7 @@ public class Usuario {
     }
 
     public void mostrarUsuario() {
-        System.out.println("Nombre: " + nombre + ", Edad: " + edad);
+        System.out.println("Usuario desde MAIN: " + nombre + " Edad: " + edad);
     }
 
     public void saludar(){
