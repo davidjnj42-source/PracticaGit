@@ -2,6 +2,11 @@ public class Usuario {
 
     private String nombre;
     private int edad;
+    private String email;
+
+    public Usuario(String nombre, int edad, String email) {
+        this.nombre = nombre;
+    }
 
     public Usuario(String nombre, int edad) {
         this.nombre = nombre;
