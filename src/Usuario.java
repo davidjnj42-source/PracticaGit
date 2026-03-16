@@ -9,7 +9,7 @@ public class Usuario {
     }
 
     public void mostrarUsuario() {
-        System.out.println("Nombre: " + nombre + " Edad: " + edad);
+        System.out.println("Nombre: " + nombre + ", Edad: " + edad);
     }
 
     public void saludar(){
